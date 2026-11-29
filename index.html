@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شفرة الصخر — الأستاذ إبراهيم فطاش</title>
+  <style>
+    :root {
+      --bg: #111418;
+      --card: #191f26;
+      --text: #f3f4f6;
+      --muted: #cbd5e1;
+      --gold: #d4af37;
+      --accent: #2563eb;
+      --border: rgba(212, 175, 55, 0.25);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .hero, .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 1.75rem;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-right: 20px; }
+    li { margin-bottom: 8px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .btn {
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #111418;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <span class="badge">صدقة جارية — تأليف: الأستاذ إبراهيم فطاش</span>
+      <h1>شفرة الصخر: المنهج العلمي والهندسي في قراءة الإشارات والرموز التكنيزية</h1>
+      <p>
+        دليل منهجي شامل للفراسة الجغرافية، وقواعد القياس الميداني، والتمييز الجيولوجي،
+        وتصنيف الرموز الحضارية، وأخلاقيات صون التراث.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="shifrat_alsakhr_complete_book.pdf" download>تحميل الكتاب الكامل (PDF)</a>
+        <a class="btn btn-secondary" href="shifrat_alsakhr_complete_book.pdf" target="_blank">قراءة مباشرة في المتصفح</a>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>أبرز محاور ومميزات الكتاب</h2>
+      <ul>
+        <li>تأسيس منهجي يميز بين النحت البشري الأصيل وعوامل التعرية الطبيعية والتوهم البصري.</li>
+        <li>قواعد الفراسة الجغرافية، وهندسة القياس، ودراسات حالة تطبيقية للجرون والرموز.</li>
+        <li>تصنيف الرموز الحيوانية، والأعضاء البشرية، والرموز الهندسية والفلكية، والأسلحة والأدوات.</li>
+        <li>التزام صارم بالمسح غير التدميري، وصون المواقع الأثرية، واحترام القوانين المنظمة للتراث.</li>
+      </ul>
+    </section>
+
+    <section class="box">
+      <h2>الصدقة الجارية ودعم الحملات الخيرية</h2>
+      <p>
+        الكتاب منشور كصدقة جارية لتعميم النفع العلمي وصون التراث. يمكن للقراء الراغبين في دعم
+        الحملات الخيرية والأنشطة التطوعية المساهمة عبر الروابط أو القنوات المعتمدة المعلنة هنا:
+      </p>
+      <div class="actions">
+        <!-- استبدل الرابط التالي برابط صفحة الدعم أو التبرع أو المنصة التي تعتمدها -->
+        <a class="btn btn-secondary" href="#charity-support" onclick="alert('أضف هنا رابط صفحة الدعم أو التبرع المعتمد'); return false;">
+          المساهمة في دعم الحملات الخيرية
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      هذا الكتاب صدقة جارية — الأستاذ إبراهيم فطاش | يُنشر ويُتداول لوجه الله تعالى دون تغيير في محتواه.
+    </footer>
+  </div>
+</body>
+</html>
